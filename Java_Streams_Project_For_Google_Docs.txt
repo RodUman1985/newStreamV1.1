@@ -1216,29 +1216,4 @@ public class Main {
 }
 ```
 
-## Инструкции по запуску
-
-1. Создайте новый Java проект
-2. Добавьте зависимость Lombok в pom.xml:
-```xml
-<dependency>
-    <groupId>org.projectlombok</groupId>
-    <artifactId>lombok</artifactId>
-    <version>1.18.30</version>
-    <scope>provided</scope>
-</dependency>
-```
-3. Скопируйте код в Main.java
-4. Запустите main() метод
-
-## Результат выполнения
-
-При запуске программа выведет результаты всех 20 задач с тестовыми данными и демонстрацией работы Java Streams API.
-
-## Особенности проекта
-
-- **20 практических задач** по Java Streams API
-- **Полные решения** с комментариями
-- **Тестовые данные** для каждой задачи
-- **Готовый к компиляции код**
-- **Демонстрация различных операций** Streams API
+## GitHab: https://github.com/RodUman1985/newStreamV1.1.git
